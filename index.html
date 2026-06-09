@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Thaaiman Traditional Organics-natural organic products </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="app-top-header">
+        <div class="brand-side">
+            <img src="thai logo.png" alt="Thaaiman Logo" class="brand-logo-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/4922/4922073.png';">
+            <div class="brand-text-wrapper">
+                <h1 class="brand-title">Thaaiman</h1>
+                <span class="brand-tagline">Nourished by Nature</span>
+            </div>
+        </div>
+        
+        <nav class="header-desktop-nav-mock">
+            <button class="mock-nav-btn active" id="mock-tab-home" onclick="switchPage('home')"><i class="fa-solid fa-house"></i> Home</button>
+            <button class="mock-nav-btn" id="mock-tab-shop" onclick="switchPage('shop')"><i class="fa-solid fa-bag-shopping"></i> Shop</button>
+            <button class="mock-nav-btn" id="mock-tab-about" onclick="switchPage('about')"><i class="fa-solid fa-circle-info"></i> About</button>
+            <button class="mock-nav-btn position-relative" id="mock-tab-cart" onclick="switchPage('cart')">
+                <i class="fa-solid fa-basket-shopping"></i> Cart
+                <span class="nav-badge-pill hidden" id="global-header-badge">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="app-body-scroll">
+        
+        <section id="page-home" class="page-view active">
+            <div class="immersive-hero-container">
+                <div class="hero-text-block">
+                    <h2 class="hero-main-title">Welcome to <br><span>Thaaiman</span></h2>
+                    
+                    <div class="leaf-divider">
+                        <hr class="leaf-line"> <i class="fa-solid fa-leaf"></i> <hr class="leaf-line">
+                    </div>
+                    
+                    <p class="hero-description-paragraph">
+                        Experience the pure goodness of unadulterated traditional grains, handpicked flours, and natural snacks straight from local farmers.
+                    </p>
+                    
+                    <button class="premium-shop-now-btn" onclick="switchPage('shop')">
+                        Shop Now <i class="fa-solid fa-circle-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="floating-features-card">
+                <div class="feature-item-unit">
+                    <div class="feature-icon-circle"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <div class="feature-meta-text">
+                        <strong>100% Organic</strong>
+                        <span>Pure & Natural</span>
+                    </div>
+                </div>
+                <div class="vertical-feature-divider"></div>
+                <div class="feature-item-unit">
+                    <div class="feature-icon-circle"><i class="fa-solid fa-wheat-awn"></i></div>
+                    <div class="feature-meta-text">
+                        <strong>Heritage Grains</strong>
+                        <span>Traditional Goodness</span>
+                    </div>
+                </div>
+                <div class="vertical-feature-divider"></div>
+                <div class="feature-item-unit">
+                    <div class="feature-icon-circle"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                    <div class="feature-meta-text">
+                        <strong>Direct Sourcing</strong>
+                        <span>From Local Farmers</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="collection-intro-heading">
+                <span class="small-caps-accent">Our Collection</span>
+                <h3 class="serif-section-title">Pure. Natural. Wholesome.</h3>
+                <div class="tiny-center-leaf"><i class="fa-solid fa-leaf"></i></div>
+                <p class="collection-subtext">Handpicked products for a healthy you and a better tomorrow.</p>
+            </div>
+            
+            <div class="category-four-column-grid">
+                <div class="grid-thumb-card" onclick="triggerDirectCategoryFilter('traditional-rice')" style="background-image: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.1) 60%), url('rice.jpeg');">
+                    <div class="grid-card-content">
+                        <h4>Rice varieties</h4>
+                        <span class="explore-arrow-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                
+                <div class="grid-thumb-card" onclick="triggerDirectCategoryFilter('traditional-flours')" style="background-image: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.1) 60%), url('millet.jpeg');">
+                    <div class="grid-card-content">
+                        <h4>Millet & Grains</h4>
+                        <span class="explore-arrow-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                
+                <div class="grid-thumb-card" onclick="triggerDirectCategoryFilter('traditional-snacks')" style="background-image: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.1) 60%), url('snacks.jpeg');">
+                    <div class="grid-card-content">
+                        <h4>Natural Snacks</h4>
+                        <span class="explore-arrow-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                
+                <div class="grid-thumb-card" onclick="triggerDirectCategoryFilter('combo-packs')" style="background-image: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.1) 60%), url('sweetner.jpeg');">
+                    <div class="grid-card-content">
+                        <h4>Sweeteners</h4>
+                        <span class="explore-arrow-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-shop" class="page-view">
+            <div class="shop-search-header">
+                <div class="search-bar-mock">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="shop-search-input"  placeholder="Search traditional products..."  oninput="handleSearchFilter()">
+                </div>
+            </div>
+
+            <div class="category-carousel-wrapper">
+                <div class="category-scroll-container">
+                    <div class="category-circle-item active" id="chip-all" onclick="filterCategory('all', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-border-all"></i></div>
+                        <span>All Items</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-traditional-rice" onclick="filterCategory('traditional-rice', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+                        <span>Traditional Rice</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-millet-and-flour" onclick="filterCategory('millet-and-flour', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-wheat-awn-circle-exclamation"></i></div>
+                        <span>millet and flour</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-pickle-and-side-dish" onclick="filterCategory('pickle-and-side-dish', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+                        <span>pickle and side dish</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-snacks" onclick="filterCategory('snacks', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-cookie"></i></div>
+                        <span>snacks</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-self-care-product" onclick="filterCategory('self-care-product', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <span>self care product</span>
+                    </div>
+                    <div class="category-circle-item" id="chip-kitchen-spices-sweetener-and-oil" onclick="filterCategory('kitchen-spices-sweetener-and-oil', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <span>kitchen spices,sweetner and oil</span>
+                    </div>
+                     <div class="category-circle-item" id="chip-pooja-products" onclick="filterCategory('pooja-products', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <span>pooja products</span>
+                    </div>
+                     <div class="category-circle-item" id="chip-wellness-product" onclick="filterCategory('wellness-product', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <span>wellness product</span>
+                    </div>
+                    <div class="category-circle-item" id="honey" onclick="filterCategory('honey', this)">
+                        <div class="circle-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <span>Honey and Honey product</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shelf-header">
+                <h3 id="shelf-title">All Products</h3>
+                <span class="shelf-count-tag" id="shelf-count">272 Items</span>
+            </div>
+
+            <div class="product-horizontal-scroller" id="product-shelf-target">
+                </div>
+        </section>
+
+        <!-- ABOUT SECTION VIEW -->
+<section id="page-about" class="page-view">
+    <div class="mobile-about-container">
+        
+        <!-- Premium Dual-Zone Company Card -->
+        <div class="profile-card premium-company-card">
+            <!-- Left Text Content Zone -->
+            <div class="company-card-left-zone">
+                <div class="decorative-placeholder-circle logo-placeholder-frame">
+                    <div class="inner-circle-canvas">
+                        <!-- Update src with your actual logo file path -->
+                        <img src="thai logo.png" alt="Company Logo" class="about-embedded-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/4922/4922073.png';">
+                    </div>
+                    <span class="placeholder-overlay-label">Company Logo<br>Place Here</span>
+                    <i class="fa-solid fa-leaf frame-leaf-accent"></i>
+                </div>
+                
+                <h3 class="about-serif-title">About Company</h3>
+                <div class="about-card-divider"><i class="fa-solid fa-leaf"></i></div>
+                <p>Thaaiman stands as a dedicated bridge bringing heritage organic elements directly to your health-conscious household. We work systematically alongside small regional farming cells to keep legacy crops unadulterated and accessible.</p>
+            </div>
+            
+            <!-- Right Background Graphic Zone (Shows the bowl of rice/grains) -->
+            <div class="company-card-right-graphic" style="background-image: url('about bg.jpeg');"></div>
+        </div>
+
+        <!-- Premium Overlapping Owner Card -->
+        <div class="profile-card premium-owner-card">
+            <!-- Left Profile Picture Frame Zone -->
+            <div class="owner-frame-side">
+                <div class="decorative-placeholder-circle photo-placeholder-frame">
+                    <div class="inner-circle-canvas">
+                        <!-- Update src with your actual owner image file path -->
+                        <img src="owner.jpeg" alt="Owner Portrait" class="about-embedded-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/3135/3135715.png';">
+                    </div>
+                    <span class="placeholder-overlay-label">Owner Image<br>Place Here</span>
+                    <i class="fa-solid fa-leaf frame-leaf-accent"></i>
+                </div>
+            </div>
+
+            <!-- Right Info Meta Block -->
+            <div class="owner-text-side">
+                <div class="owner-badge-mini-icon"><i class="fa-solid fa-user-gear"></i></div>
+                <h3 class="about-serif-title">About the Owner</h3>
+                <div class="about-card-divider"><i class="fa-solid fa-leaf"></i></div>
+                <p> Mr P Sivakumar the founder of Thaaiman iyarkai angadi .Driven by native agricultural preservation values, the founder conceptualized Thaaiman to eliminate standard corporate commercial distribution layers—ensuring fair profits to farmers and premium authenticity to families.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <section id="page-cart" class="page-view">
+            <div class="cart-view-header">
+                <h3><i class="fa-solid fa-basket-shopping"></i> Selected Items</h3>
+            </div>
+
+            <div class="empty-basket-fallback" id="cart-empty-state">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <p>Your basket is empty right now.</p>
+                <button class="return-shop-btn" onclick="switchPage('shop')">Explore Products</button>
+            </div>
+
+            <div id="cart-active-container" class="hidden">
+                <div class="items-list-wrapper" id="cart-items-injector">
+                    </div>
+
+                <button class="checkout-trigger-btn" id="checkout-action-btn" onclick="openCheckoutFormPanel()">
+                    Place Order <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+
+                <div class="checkout-form-panel hidden" id="form-panel-wrapper">
+                    <h4><i class="fa-solid fa-user-check"></i> Customer Information</h4>
+                    <form id="app-checkout-form" onsubmit="handleFinalOrderDispatch(event)">
+                        
+                        <div class="form-field-group">
+                            <label>Your Full Name *</label>
+                            <input type="text" id="cust-name" placeholder="E.g., Rakesh P" required>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label>Contact Number *</label>
+                            <input type="tel" id="cust-phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label>Complete Delivery Address *</label>
+                            <textarea id="cust-address" placeholder="Door No, Street Name, Landmark, City, Pincode" required></textarea>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label>Payment Mode *</label>
+                            <div class="payment-pills-row">
+                                <label class="payment-pill-label">
+                                    <input type="radio" name="payment-mode" value="COD" checked onchange="updateSummaryCalculations()">
+                                    <div class="pill-custom-design">
+                                        <i class="fa-solid fa-money-bill-wave"></i>
+                                        <span>Cash on Delivery</span>
+                                    </div>
+                                </label>
+                                <label class="payment-pill-label">
+                                    <input type="radio" name="payment-mode" value="Online" onchange="updateSummaryCalculations()">
+                                    <div class="pill-custom-design">
+                                        <i class="fa-solid fa-credit-card"></i>
+                                        <span>Online Payment</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="receipt-invoice-box">
+                            <div class="receipt-row">
+                                <span>Items Subtotal:</span>
+                                <span id="lbl-subtotal">₹0</span>
+                            </div>
+                            <div class="receipt-row delivery-charge-text" id="lbl-delivery-row">
+                                <span>Delivery Fee (COD):</span>
+                                <span id="lbl-delivery">₹60</span>
+                            </div>
+                            <hr class="receipt-divider">
+                            <div class="receipt-row final-total-row">
+                                <span>Total Amount:</span>
+                                <span id="lbl-grandtotal">₹0</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="whatsapp-dispatch-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Send Order to WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="app-bottom-navbar">
+        <button class="nav-tab-item active" id="tab-home" onclick="switchPage('home')">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </button>
+        <button class="nav-tab-item" id="tab-shop" onclick="switchPage('shop')">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Products</span>
+        </button>
+        <button class="nav-tab-item" id="tab-about" onclick="switchPage('about')">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About</span>
+        </button>
+        <button class="nav-tab-item position-relative" id="tab-cart" onclick="switchPage('cart')">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <span>Cart</span>
+            <span class="navbar-cart-counter hidden" id="global-badge">0</span>
+        </button>
+    </footer>
+
+    <div class="success-fullscreen-overlay hidden" id="order-success-screen">
+        <div class="success-card-pop">
+            <div class="checkmark-pulse-ring">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Order Logged!</h3>
+            <p>Compiling your data structure. Opening WhatsApp instantly to complete order placement...</p>
+            
+            <div class="post-checkout-summary-mini">
+                <div class="mini-row"><span>Delivery Fee:</span> <span id="pop-delivery">₹0</span></div>
+                <div class="mini-row"><span>Final Due Amount:</span> <span id="pop-total" style="font-weight: 800; color: #2c5e3b;">₹0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
